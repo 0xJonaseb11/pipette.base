@@ -58,7 +58,7 @@
     "prettier": "~3.9.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.22.2",
-    "type-fest": "~5.8.0",
+    "type-fest": "~5.9.0",
     "typescript": "~5.8.2",
     "vercel": "~58.3.0"
   },
